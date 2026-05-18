@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción para taller web</title>
+</head>
+<body>
+
+    <h1>Formulario de Inscripción</h1>
+    <p>Por favor complete la siguiente información para registrarse en el taller de desarrollo web.</p>
+    <p>Llene todos los campos con información válida.</p>
+
+    <form action="#" method="post">
+
+        <!-- SECCIÓN 1 -->
+        <fieldset>
+            <legend>Datos personales</legend>
+
+            <label for="nombre">Nombres y apellidos:</label><br>
+            <input type="text" id="nombre" name="nombre"
+            placeholder="Ingrese sus nombres completos"
+            minlength="5" maxlength="80" required>
+            <br><br>
+
+            <label for="correo">Correo electrónico:</label><br>
+            <input type="email" id="correo" name="correo"
+            placeholder="usuario@correo.com" required>
+            <br><br>
+
+            <label for="telefono">Número de teléfono:</label><br>
+            <input type="tel" id="telefono" name="telefono"
+            placeholder="0987654321"
+            pattern="[0-9]{10}" required>
+            <br><br>
+
+            <label for="edad">Edad:</label><br>
+            <input type="number" id="edad" name="edad"
+            min="15" max="70" step="1" required>
+            <br><br>
+
+            <label for="fechaNacimiento">Fecha de nacimiento:</label><br>
+            <input type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+
+        </fieldset>
+
+        <br>
+
+        <!-- SECCIÓN 2 -->
+        <fieldset>
+            <legend>Datos académicos</legend>
+
+            <label for="carrera">Carrera o curso:</label><br>
+            <input type="text" id="carrera" name="carrera"
+            placeholder="Ejemplo: Ingeniería en Computación"
+            required>
+            <br><br>
+
+            <label for="nivel">Nivel académico:</label><br>
+            <select id="nivel" name="nivel" required>
+                <option value="">Seleccione una opción</option>
+                <option value="bachiller">Bachillerato</option>
+                <option value="tecnico">Tecnológico</option>
+                <option value="tecnico">Tercer Nivel</option>
+                <option value="tecnico">Cuarto Nivel</option>
+            </select>
+            <br><br>
+
+            <label for="institucion">Institución educativa:</label><br>
+            <input type="text" id="institucion" name="institucion"
+            placeholder="Nombre de la institución"
+            maxlength="100">
+
+        </fieldset>
+
+        <br>
+
+        <!-- SECCIÓN 3 -->
+        <fieldset>
+            <legend>Preferencias del taller</legend>
+
+            <p>Modalidad del taller:</p>
+
+            <input type="radio" id="presencial" name="modalidad" value="presencial" required>
+            <label for="presencial">Presencial</label>
+
+            <input type="radio" id="virtual" name="modalidad" value="virtual">
+            <label for="virtual">Virtual</label>
+
+            <input type="radio" id="hibrida" name="modalidad" value="hibrida">
+            <label for="hibrida">Híbrida</label>
+
+            <br><br>
+
+            <p>Temas de interés:</p>
+
+            <input type="checkbox" id="javascript" name="temas" value="javascript">
+            <label for="javascript">JavaScript</label>
+
+            <input type="checkbox" id="css" name="temas" value="css">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="html" name="temas" value="html">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="basesdatos" name="temas" value="basesdatos">
+            <label for="basesdatos">Bases de Datos</label>
+
+            <br><br>
+
+            <label for="conocimiento">Nivel de conocimiento previo:</label><br>
+
+            <select id="conocimiento" name="conocimiento" required>
+                <option value="">Seleccione el nivel</option>
+                <option value="basico">Básico</option>
+                <option value="intermedio">Intermedio</option>
+                <option value="avanzado">Avanzado</option>
+            </select>
+
+            <br><br>
+
+            <label for="color">Color favorito:</label><br>
+            <input type="color" id="color" name="color">
+
+            <br><br>
+
+            <label for="motivacion">Nivel de motivación:</label><br>
+            <input type="range" id="motivacion" name="motivacion"
+            min="1" max="10" step="1">
+
+        </fieldset>
+
+        <br>
+
+        <!-- SECCIÓN 4 -->
+        <fieldset>
+            <legend>Disponibilidad</legend>
+
+            <label for="fechaInicio">Escoga la fecha en la que desea iniciar:</label><br>
+            <input type="date" id="fechaInicio" name="fechaInicio">
+            <br><br>
+
+            <label for="hora">Hora disponible:</label><br>
+            <input type="time" id="hora" name="hora">
+            <br><br>
+
+            <label for="jornada">Escoga la Jornada:</label><br>
+            <select id="jornada" name="jornada">
+                <option value="">Seleccione</option>
+                <option value="manana">Matutino</option>
+                <option value="tarde">Diurno</option>
+                <option value="noche">Nocturno</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <!-- SECCIÓN 5 -->
+        <fieldset>
+            <legend>Información adicional</legend>
+
+            <label for="archivo">Subir archivo de ejemplo:</label><br>
+            <input type="file" id="archivo" name="archivo">
+            <br><br>
+
+            <label for="perfil">Portafolio o perfil académico:</label><br>
+            <input type="url" id="perfil" name="perfil"
+            placeholder="https://www.ejemplo.com">
+            <br><br>
+
+            <label for="comentarios">Comentarios adicionales:</label><br>
+            <textarea id="comentarios" name="comentarios"
+            rows="6" cols="45"
+            placeholder="Escriba aquí cualquier información adicional..."></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Enviar inscripción</button>
+        <button type="reset">Limpiar formulario</button>
+
+    </form>
+
+</body>
+</html>
